@@ -1,0 +1,80 @@
+body {
+  font-family: "Open Sans";
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px;
+  background-color: rgb(13, 17, 18);
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  color: #e5e5e5;
+
+}
+
+nav a {
+ padding-left: 10px;
+ color: #e5e5e5;
+}
+
+footer {
+  display: flex; 
+  justify-content: center;
+  padding-top: 25px;
+  background-color: rgb(13, 17, 18);
+}
+
+.footlink {
+  padding-bottom: 15px;
+}
+
+.footlink a {
+  color: #e5e5e5;
+}
+
+
+#about {
+  padding: 25px;
+  background-color: rgb(31,33,36);
+  color: #e5e5e5;
+}
+
+#about h1 {
+  font-size: 72px;
+}
+
+#projects {
+  padding: 25px;
+  background-color: white;
+  color: black;
+  align-items: center;
+ 
+}
+
+#my-image {
+  display: block;
+  margin: auto;
+}
+
+#contact {
+  padding: 25px;
+  background-color: rgb(31,33,36);
+  color: #e5e5e5;
+}
+
+
+#contact form {
+  padding: 25px;
+
+}
+
+#copyright {
+  color: #e5e5e5;
+  text-align: center;
+  background-color: rgb(13, 17, 18);
+  padding-bottom: 15px;
+}
